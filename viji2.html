@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mycss.css"
+    <head> 
+        <title>fundamental of web development registration</title>
+    </head>
+    <style>
+        h1{color:navy;background-color:pink; border: 5px dotted black; text-align: center;}
+    </style>
+    <body>
+        <h1>Fundamental Of Web Development Registration Form</h1>
+        <form>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" style="font-style:italic;" required><br><br>
+            <label for="phone number">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required><br><br>
+            <label for="email address">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male" >Male</label><br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label  for="female">Female</label><br>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label><br>
+            <label for="course">course:</label><br>
+            <select id="course" name="course" required>
+            <option value="">--Select course--</option>
+            <option value="fullstack">Full stack web development</option>
+            <option value="frontend">Frontend Development</option>
+            <option value="backend">Backend Development</option>
+            <option value="Frameworks">Frameworks of FWD</option>
+            </select><br><br>
+            <label for="qualification">Educational Qualification:</label><br>
+            <select id="qualification"name="qualification">
+            <option value="">--select--</option>
+            <option value="bsc">B.SC</option>
+            <option value="mca">MCA</option>
+            <option value="degree">Degree</option>
+            <option value="other">other</option>
+            </select><br><br>
+            <label for="college">College Name:</label><br>
+            <input type="'text" id="college" name="college"><br>
+            <label for="resume">Upload Resume (PDF/DOC):</label><br>
+            <input type="file" id="resume"   name="resume" accept=".pdf,.doc,.docx"><br>
+            <label for="address">Permanent Address:</label><br>
+            <textarea id="address" name="address" rows="3" cols="30"></textarea><br>
+            <label for="startdate">Available Start Date:</label><br>
+            <input type="date" id="startdate" name="startdate"><br>
+            <input type="checkbox" id="agree" name="agree" required>
+            <label4 for="agree">I confirm that the above information is accurate and i agree to the term and condition</label4><br>
+            <input style="color:yellowgreen;" type="submit" value="Register">                  
+    </body>
+
+</html>
+</form>
